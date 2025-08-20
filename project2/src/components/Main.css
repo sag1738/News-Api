@@ -1,0 +1,87 @@
+/* Main.css */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.newsimg img {
+    object-fit: cover;
+    height: 40vh;
+    width: 100%;
+}
+
+.newstitle {
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.info {
+    width: 50vw;
+}
+
+.newsdescription {
+    text-align: center;
+    font-size: 1.2rem;
+    margin: 2px 0 0 10px;
+}
+
+.newsbtn {
+    text-align: center;
+    font-size: 1rem;
+    margin: 3% 40%;
+}
+.Newslogo img{
+    width: 5%;
+    margin: 0 50%;
+}
+
+@media screen and (max-width: 900px) {
+    .info {
+        margin: 0 3%;
+        width: 90%;
+    }
+
+    .newsbtn {
+        width: 40%;
+        margin: 3% 30%;
+    }
+
+    .newstitle {
+        font-size: 1.2rem;
+    }
+
+    .newsdescription {
+        font-size: 1rem;
+    }
+
+    .newsbtn {
+        font-size: 0.9rem;
+    }
+    .Newslogo img{
+        width: 9vw;
+        
+    }
+}
+
+/* News */
+
+.Newsheading {
+    text-align: center;
+    font-size: 3rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+/* spinner */
+.loadinggif{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.loader{
+    width: 20vw;
+    
+}
+
